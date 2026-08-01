@@ -1,11 +1,37 @@
-<div align="center">
+# GearHub - Vehicle Market Intelligence & AI Copilot
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+GearHub is a cross-platform application that provides intelligent vehicle market insights, real-time comparisons, and an embedded AI Copilot (GearBot) for multi-modal diagnostics and dashboard filtering.
 
-  <h1>Built with AI Studio</h2>
+## Architecture
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Frontend:** Next.js (React), Tailwind CSS, Recharts for data visualization, and Lucide React for icons. (Original architecture requested Flutter, but currently built as a Next.js web application for AI Studio).
+- **Backend (Proposed):** FastAPI (Python) with LangGraph/LangChain. (A Next.js API route is currently implemented for the Gemini AI).
+- **Database:** Supabase (PostgreSQL) with `pgvector` for OEM manual embeddings.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Features
 
-</div>
+- **Market Dashboard:** Real-time metrics, depreciation charts, and vehicle spec matrices.
+- **AI Copilot (GearBot):** Chat interface powered by Gemini 1.5 Pro to update dashboard filters via function calling and perform image-based diagnostics.
+- **Dark Mode:** Fully supported dark and light modes.
+- **Price Alerts:** Set custom threshold price alerts for specific vehicles.
+- **Comparison Tool:** Select multiple vehicles to compare features side-by-side.
+
+## Requirements
+
+The backend requires the dependencies listed in `requirements.txt`:
+\`\`\`bash
+pip install -r requirements.txt
+\`\`\`
+
+## Running the Application
+
+1. Install dependencies:
+\`\`\`bash
+npm install
+\`\`\`
+
+2. Set environment variables in `.env` based on `.env.example`.
+3. Start the development server:
+\`\`\`bash
+npm run dev
+\`\`\`
